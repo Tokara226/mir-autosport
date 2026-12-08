@@ -1,0 +1,73 @@
+/* Общие для всех страниц: цвета, шрифты, ширина контента, шапка и подвал.
+   Тема переключается классом dark-theme на <body> (js/common.js). */
+
+:root {
+    --bg: #F4F1EC;
+    --bg-alt: #ECE8E1;
+    --text: #1B1B1D;
+    --muted: #5E5E62;
+    --accent: #BE4220;
+    --on-accent: #FFFFFF;
+    --line: #D8D3CA;
+    --on-photo: #F5F2EE;
+    --font-head: 'Oswald', 'Arial Narrow', sans-serif;
+    --font-body: 'Golos Text', 'Segoe UI', Arial, sans-serif;
+    --radius: 6px;
+    --t: 200ms ease;
+    color-scheme: light;
+}
+
+body.dark-theme {
+    --bg: #111113;
+    --bg-alt: #19191B;
+    --text: #F5F2EE;
+    --muted: #B5B5B5;
+    --accent: #F06B45;
+    --on-accent: #111113;
+    --line: #2E2E31;
+    color-scheme: dark;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 88px; scrollbar-gutter: stable; }
+
+.wrap { width: min(1320px, 100%); margin: 0 auto; padding: 0 24px; }
+
+.toggle { padding: 7px 14px; background: none; border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); font: 500 .875rem var(--font-body); cursor: pointer; transition: color var(--t), border-color var(--t), background var(--t); }
+.toggle:hover { color: var(--accent); border-color: var(--accent); }
+.toggle.active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+/* Шапка */
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); font: 400 1rem/1.5 var(--font-body); color: var(--text); }
+.site-header a, .site-footer a { text-decoration: none; }
+.header-inner { display: flex; align-items: center; gap: 32px; height: 72px; }
+.brand { font: 700 1.5rem/1 var(--font-head); font-style: italic; text-transform: uppercase; letter-spacing: .01em; }
+.brand:hover { color: var(--accent); }
+.main-nav { display: flex; gap: 32px; margin-left: auto; }
+.nav-link { position: relative; padding: 8px 0; font-weight: 500; font-size: .95rem; }
+.nav-link::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform var(--t); }
+.nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+.nav-link.active { color: var(--accent); }
+.header-right { display: flex; gap: 8px; }
+.burger-btn { display: none; }
+
+/* Подвал */
+.site-footer { margin-top: 0; padding: 56px 0; background: var(--bg-alt); border-top: 1px solid var(--line); color: var(--muted); font: 400 .9rem/1.6 var(--font-body); }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
+.footer-grid strong { display: block; margin-bottom: 8px; color: var(--text); font: 600 1.15rem var(--font-head); }
+.footer-grid p, .footer-grid ul { margin: 0 0 8px; padding: 0; list-style: none; }
+.site-footer a:hover { color: var(--accent); }
+
+@media (max-width: 900px) {
+    .header-inner { gap: 12px; height: 64px; }
+    .header-right { margin-left: auto; }
+    .burger-btn { display: inline-block; }
+    .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; margin: 0; padding: 8px 24px 16px; background: var(--bg); border-bottom: 1px solid var(--line); }
+    .main-nav.open { display: flex; }
+    .nav-link { padding: 12px 0; }
+    .nav-link::after { display: none; }
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}

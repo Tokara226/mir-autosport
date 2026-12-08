@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   Атлас трасс — Мир автогонок
+  </title>
+<link href="img/logo.png" rel="icon" type="image/png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap&subset=cyrillic">
+<link href="css/style.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/layout.css">
+<script defer="True" src="js/common.js">
+</script>
+<script defer="True" src="js/tracks.js">
+</script>
+</head>
+<body data-page="tracks">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Мир автогонок</a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link active" href="tracks.html" aria-current="page">Трассы</a>
+      <a class="nav-link" href="garage.html">Техника</a>
+      <a class="nav-link" href="history.html">История</a>
+      <a class="nav-link" href="tickets.html">Билеты</a>
+    </nav>
+    <div class="header-right">
+      <button class="toggle" id="theme-toggle-btn" type="button" aria-pressed="true"><span id="theme-toggle-label">Светлая тема</span></button>
+      <button class="toggle burger-btn" id="burger-btn" type="button" aria-controls="main-nav" aria-expanded="false">Меню</button>
+    </div>
+  </div>
+</header>
+<main class="container" id="top">
+<section class="page-hero">
+<div class="intro-copy">
+<span class="page-kicker">
+      01 / Автодромы
+     </span>
+<h1 class="page-title">
+      Легендарные трассы
+     </h1>
+<p class="page-lead">
+      Четыре европейских автодрома: конфигурации, фотографии, история и расположение.
+     </p>
+</div>
+
+</section>
+<div class="circuit-selector-grid" id="circuit-selector">
+<button class="circuit-select-card active" data-track="monza" type="button">
+<span class="circuit-country">
+      Италия • Формула-1
+     </span>
+<span class="circuit-card-name">
+      Autodromo Nazionale Monza
+     </span>
+<span class="circuit-card-meta">
+      5,793 км • Открыт в 1922
+     </span>
+</button>
+<button class="circuit-select-card" data-track="spa" type="button">
+<span class="circuit-country">
+      Бельгия • F1 / WEC / GT3
+     </span>
+<span class="circuit-card-name">
+      Circuit de Spa-Francorchamps
+     </span>
+<span class="circuit-card-meta">
+      7,004 км • Арденны
+     </span>
+</button>
+<button class="circuit-select-card" data-track="lemans" type="button">
+<span class="circuit-country">
+      Франция • 24 часа Ле-Мана
+     </span>
+<span class="circuit-card-name">
+      Circuit de la Sarthe
+     </span>
+<span class="circuit-card-meta">
+      13,626 км • С 1923 года
+     </span>
+</button>
+<button class="circuit-select-card" data-track="nurburgring" type="button">
+<span class="circuit-country">
+      Германия • 24h Nürburgring
+     </span>
+<span class="circuit-card-name">
+      Nürburgring Nordschleife
+     </span>
+<span class="circuit-card-meta">
+      20,832 км • Горы Айфель
+     </span>
+</button>
+</div>
+<!-- ПАСПОРТ И ВИЗУАЛ ТРАССЫ -->
+<section class="section-block">
+<div class="track-main-grid">
+<article class="panel-card">
+<div class="panel-head">
+<h2 class="panel-title">
+        Конфигурация и вид автодрома
+       </h2>
+<div class="view-switch">
+<button class="view-btn active" id="view-map-btn" type="button">
+         Схема трассы
+        </button>
+<button class="view-btn" id="view-photo-btn" type="button">
+         Фото автодрома
+        </button>
+</div>
+</div>
+<figure>
+<div aria-label="Увеличить изображение" class="track-stage" id="track-stage" role="button" tabindex="0" title="Нажмите, чтобы увеличить изображение">
+<img alt="" class="map-mode" id="track-visual-img"/>
+</div>
+<figcaption class="track-caption-bar">
+<span id="track-caption">
+         Схема трассы
+        </span>
+<span>
+         Нажмите на картинку для увеличения
+        </span>
+</figcaption>
+</figure>
+</article>
+<article class="panel-card passport-body">
+<span class="page-kicker" id="p-series">
+</span>
+<h2 class="section-title" id="p-title">
+</h2>
+<p class="passport-desc" id="p-desc">
+</p>
+<div class="passport-grid">
+<div class="stat-tile">
+<div class="stat-tile-label">
+         Расположение
+        </div>
+<div class="stat-tile-val" id="p-location">
+</div>
+</div>
+<div class="stat-tile">
+<div class="stat-tile-label">
+         Длина круга
+        </div>
+<div class="stat-tile-val" id="p-length">
+</div>
+</div>
+<div class="stat-tile">
+<div class="stat-tile-label">
+         Количество поворотов
+        </div>
+<div class="stat-tile-val" id="p-turns">
+</div>
+</div>
+<div class="stat-tile">
+<div class="stat-tile-label">
+         Главные соревнования
+        </div>
+<div class="stat-tile-val" id="p-events">
+</div>
+</div>
+<div class="stat-tile">
+<div class="stat-tile-label">
+         Рекорд / дистанция
+        </div>
+<div class="stat-tile-val" id="p-record">
+</div>
+</div>
+<div class="stat-tile">
+<div class="stat-tile-label">
+         Тип трассы
+        </div>
+<div class="stat-tile-val" id="p-type">
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- ЧЕМ ЗНАМЕНИТА ЭТА ТРАССА -->
+<section class="section-block">
+<div class="section-head">
+<div>
+<h2 class="section-title" id="facts-heading">
+       Чем знаменит автодром
+      </h2>
+<p class="section-sub">
+       Ключевые исторические и архитектурные особенности, за которые эту трассу знают во всем мире
+      </p>
+</div>
+</div>
+<div class="facts-grid" id="facts-grid">
+</div>
+</section>
+<!-- ВСТРОЕННАЯ КАРТА РАСПОЛОЖЕНИЯ -->
+<section class="section-block">
+<div class="panel-card">
+<div class="panel-head">
+<h2 class="panel-title">
+       Расположение на карте
+      </h2>
+<span id="geo-region">
+</span>
+</div>
+<div class="geo-map-grid">
+<div class="iframe-wrap">
+<iframe id="geo-iframe" loading="lazy" title="Карта расположения автодрома">
+</iframe>
+</div>
+<aside class="geo-aside">
+<div>
+<span class="page-kicker">
+         Ориентиры для зрителей
+        </span>
+<h3 class="section-title" id="geo-title">
+</h3>
+<p class="section-sub" id="geo-desc">
+</p>
+</div>
+<div class="stat-tile">
+<div class="stat-tile-label">
+         Рельеф и координаты
+        </div>
+<div class="stat-tile-val" id="geo-meta">
+</div>
+</div>
+</aside>
+</div>
+</div>
+</section>
+</main>
+<!-- Лайтбокс для просмотра схемы или фото в полном размере -->
+<div aria-label="Просмотр материала" aria-modal="true" class="modal-backdrop" id="lightbox-modal" role="dialog">
+<div class="lightbox-window">
+<img alt="" id="lightbox-img"/>
+<div class="lightbox-foot">
+<span id="lightbox-caption">
+</span>
+<button class="btn-sm" id="lightbox-close" type="button">
+      Закрыть ✕
+     </button>
+</div>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Мир автогонок</strong>
+      <p>Автоспортивный портал: дисциплины, трассы, техника, история и билеты.</p>
+    </div>
+    <ul aria-label="Страницы сайта">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="tracks.html">Трассы</a></li>
+      <li><a href="garage.html">Техника</a></li>
+      <li><a href="history.html">История</a></li>
+      <li><a href="tickets.html">Билеты</a></li>
+    </ul>
+    <div>
+      <p>Фотографии — Wikimedia Commons, авторы указаны под снимками.</p>
+      <p><a href="photo-credits.html">Источники фотографий</a></p>
+      <p><button class="toggle" id="back-to-top" type="button">Наверх</button></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

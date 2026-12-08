@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   Билеты и этапы — Мир автогонок
+  </title>
+<link href="img/logo.png" rel="icon" type="image/png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap&subset=cyrillic">
+<link href="css/style.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/layout.css">
+<script defer="True" src="js/common.js">
+</script>
+<script defer="True" src="js/tickets.js">
+</script>
+</head>
+<body data-page="tickets">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Мир автогонок</a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link" href="tracks.html">Трассы</a>
+      <a class="nav-link" href="garage.html">Техника</a>
+      <a class="nav-link" href="history.html">История</a>
+      <a class="nav-link active" href="tickets.html" aria-current="page">Билеты</a>
+    </nav>
+    <div class="header-right">
+      <button class="toggle" id="theme-toggle-btn" type="button" aria-pressed="true"><span id="theme-toggle-label">Светлая тема</span></button>
+      <button class="toggle burger-btn" id="burger-btn" type="button" aria-controls="main-nav" aria-expanded="false">Меню</button>
+    </div>
+  </div>
+</header>
+<main class="container" id="top">
+<section class="page-hero">
+<div class="intro-copy">
+<span class="page-kicker">
+      04 / Посещение
+     </span>
+<h1 class="page-title">
+      Билеты на гонки
+     </h1>
+<p class="page-lead">
+      Выберите этап сезона 2026–2027, соберите заказ и сформируйте электронный пропуск.
+     </p>
+</div>
+
+</section>
+<!-- КАТАЛОГ И КОРЗИНА -->
+<section class="section-block">
+<div class="section-head">
+<div>
+<h2 class="section-title">
+       Каталог пропусков и корзина заказа
+      </h2>
+<p class="section-sub">
+       Перетащите карточку этапа в корзину справа или добавьте кнопкой
+      </p>
+</div>
+</div>
+<div class="tickets-store-grid">
+<div class="catalog-grid" id="tickets-catalog">
+<article class="ticket-card" data-ticket-id="qatar-f1" data-ticket-name="Гран-при Катара 2026 (Formula 1)" data-ticket-price="320">
+<div>
+<span class="ticket-series-badge">
+         Formula 1 • Раунд 22
+        </span>
+<h3 class="ticket-name">
+         Гран-при Катара 2026
+        </h3>
+<p class="ticket-meta">
+         27–29 ноября 2026 • Lusail International Circuit, Катар
+        </p>
+</div>
+<div class="ticket-card-foot">
+<span class="ticket-price">
+         320 €
+        </span>
+<button class="btn-sm add-ticket-btn" type="button">
+         + В корзину
+        </button>
+</div>
+</article>
+<article class="ticket-card" data-ticket-id="abudhabi-f1" data-ticket-name="Гран-при Абу-Даби 2026 (Formula 1)" data-ticket-price="390">
+<div>
+<span class="ticket-series-badge">
+         Formula 1 • Финал сезона
+        </span>
+<h3 class="ticket-name">
+         Гран-при Абу-Даби 2026
+        </h3>
+<p class="ticket-meta">
+         4–6 декабря 2026 • Yas Marina Circuit, ОАЭ
+        </p>
+</div>
+<div class="ticket-card-foot">
+<span class="ticket-price">
+         390 €
+        </span>
+<button class="btn-sm add-ticket-btn" type="button">
+         + В корзину
+        </button>
+</div>
+</article>
+<article class="ticket-card" data-ticket-id="montecarlo-wrc" data-ticket-name="95-е Ралли Монте-Карло 2027 (WRC)" data-ticket-price="145">
+<div>
+<span class="ticket-series-badge">
+         FIA WRC • Открытие 2027
+        </span>
+<h3 class="ticket-name">
+         Ралли Монте-Карло 2027
+        </h3>
+<p class="ticket-meta">
+         21–24 января 2027 • Монако / Французские Альпы
+        </p>
+</div>
+<div class="ticket-card-foot">
+<span class="ticket-price">
+         145 €
+        </span>
+<button class="btn-sm add-ticket-btn" type="button">
+         + В корзину
+        </button>
+</div>
+</article>
+<article class="ticket-card" data-ticket-id="qatar-wec" data-ticket-name="1812 км Катара 2027 (FIA WEC)" data-ticket-price="190">
+<div>
+<span class="ticket-series-badge">
+         FIA WEC • Марафон 10 ч
+        </span>
+<h3 class="ticket-name">
+         1812 км Катара 2027
+        </h3>
+<p class="ticket-meta">
+         25–27 марта 2027 • Lusail International Circuit, Катар
+        </p>
+</div>
+<div class="ticket-card-foot">
+<span class="ticket-price">
+         190 €
+        </span>
+<button class="btn-sm add-ticket-btn" type="button">
+         + В корзину
+        </button>
+</div>
+</article>
+</div>
+<aside class="cart-panel" id="cart-dropzone">
+<div class="cart-head">
+<div>
+<h3 class="section-title">
+         Корзина билетов
+        </h3>
+<small id="cart-items-count">
+         Позиций: 1
+        </small>
+</div>
+<button class="btn-sm" id="clear-cart-btn" type="button">
+        Очистить
+       </button>
+</div>
+<div class="cart-drop-hint">
+       Перетащите карточку билета сюда для добавления в заказ
+      </div>
+<ul class="cart-items-list" id="cart-items-list">
+</ul>
+<div class="cart-total-box">
+<span>
+        Итого к оплате:
+       </span>
+<span class="cart-total-sum" id="cart-total-sum">
+        320 €
+       </span>
+</div>
+</aside>
+</div>
+</section>
+<!-- ФОРМА БРОНИРОВАНИЯ -->
+<section class="section-block">
+<div class="section-head">
+<div>
+<h2 class="section-title">
+       Оформление электронного пропуска
+      </h2>
+<p class="section-sub">
+       Заполните данные посетителя, выберите категорию трибуны и подтвердите проверочный код
+      </p>
+</div>
+</div>
+<div class="booking-grid">
+<form class="booking-form" id="ticket-order-form">
+<fieldset class="form-fieldset">
+<legend>
+        1. Данные владельца пропуска
+       </legend>
+<div class="form-row-2">
+<div class="form-field">
+<label for="buyer-name">
+          Фамилия и имя *
+         </label>
+<input class="form-control" id="buyer-name" maxlength="60" minlength="2" name="buyerName" placeholder="Имя Фамилия" required="" type="text"/>
+</div>
+<div class="form-field">
+<label for="buyer-email">
+          Электронная почта *
+         </label>
+<input class="form-control" id="buyer-email" name="buyerEmail" placeholder="name@example.com" required="" type="email"/>
+</div>
+</div>
+<div class="form-row-2">
+<div class="form-field">
+<label for="buyer-phone">
+          Телефон *
+         </label>
+<input class="form-control" id="buyer-phone" name="buyerPhone" pattern="[+0-9\s\-\(\)]{7,20}" placeholder="+7 (999) 123-45-67" required="" type="tel"/>
+</div>
+<div class="form-field">
+<label for="buyer-pin">
+          PIN-код электронного пропуска *
+         </label>
+<input class="form-control" id="buyer-pin" maxlength="12" minlength="4" name="buyerPin" placeholder="Минимум 4 символа" required="" type="password"/>
+</div>
+</div>
+</fieldset>
+<fieldset class="form-fieldset">
+<legend>
+        2. Параметры трибуны и прибытия
+       </legend>
+<div class="form-row-2">
+<div class="form-field">
+<label for="main-event-select">
+          Основной этап поездки
+         </label>
+<select class="form-control" id="main-event-select" name="mainEvent">
+<option value="Гран-при Катара 2026 (F1)">
+           Гран-при Катара 2026 (27–29 нояб.)
+          </option>
+<option value="Гран-при Абу-Даби 2026 (F1)">
+           Гран-при Абу-Даби 2026 (4–6 дек.)
+          </option>
+<option value="95-е Ралли Монте-Карло 2027 (WRC)">
+           Ралли Монте-Карло 2027 (21–24 янв.)
+          </option>
+<option value="1812 км Катара 2027 (WEC)">
+           1812 км Катара 2027 (25–27 мар.)
+          </option>
+</select>
+</div>
+<div class="form-field">
+<label for="arrival-dt">
+          Дата и время прибытия
+         </label>
+<input class="form-control" id="arrival-dt" name="arrivalDt" required="" type="datetime-local" value="2026-11-27T11:00"/>
+</div>
+</div>
+<div class="form-field">
+<label>
+         Категория зрительской зоны
+        </label>
+<div class="radio-cards-row">
+<label class="radio-card">
+<input checked="" data-mult="1" name="seatTier" type="radio" value="general"/>
+<span>
+<strong>
+            Общий доступ
+           </strong>
+           Свободные холмы (×1.0)
+          </span>
+</label>
+<label class="radio-card">
+<input data-mult="1.5" name="seatTier" type="radio" value="grandstand"/>
+<span>
+<strong>
+            Главная трибуна
+           </strong>
+           Напротив боксов (×1.5)
+          </span>
+</label>
+<label class="radio-card">
+<input data-mult="2.4" name="seatTier" type="radio" value="paddock"/>
+<span>
+<strong>
+            Paddock Club
+           </strong>
+           Лаунж и пит-лейн (×2.4)
+          </span>
+</label>
+</div>
+</div>
+<div class="form-row-2">
+<div class="form-field">
+<label for="guest-count">
+          Количество гостей (1–6)
+         </label>
+<input class="form-control" id="guest-count" max="6" min="1" name="guestCount" type="number" value="1"/>
+</div>
+<div class="form-field">
+<label for="pass-photo">
+          Фото для бейджа (необязательно)
+         </label>
+<input accept="image/*" class="form-control" id="pass-photo" name="passPhoto" type="file"/>
+</div>
+</div>
+<div class="form-field">
+<label for="order-notes">
+         Комментарий к заказу
+        </label>
+<textarea class="form-control" id="order-notes" maxlength="200" name="orderNotes" placeholder="Пожелания по сектору трибуны или трансферу..." rows="2"></textarea>
+</div>
+<div class="checkbox-stack">
+<label class="checkbox-line">
+<input data-extra="45" id="opt-pitwalk" type="checkbox"/>
+<span>
+          Добавить прогулку по пит-лейн в четверг (+45 €)
+         </span>
+</label>
+<label class="checkbox-line">
+<input data-extra="25" id="opt-parking" type="checkbox"/>
+<span>
+          Забронировать парковочное место P1 (+25 €)
+         </span>
+</label>
+<label class="checkbox-line">
+<input checked="" id="opt-rules" required="" type="checkbox"/>
+<span>
+          Подтверждаю согласие с правилами безопасности автодрома *
+         </span>
+</label>
+</div>
+</fieldset>
+<div class="captcha-box">
+<div class="captcha-top">
+<div>
+<div id="captcha-prompt-label">
+          Проверка: введите буквы с учетом регистра
+         </div>
+<small>
+          При ошибке автоматически откроется выражение N + M
+         </small>
+</div>
+<div>
+<span class="captcha-display" id="captcha-code-display">
+          aBcDe
+         </span>
+<button class="btn-sm" id="refresh-captcha-btn" title="Обновить код" type="button">
+          ↻
+         </button>
+</div>
+</div>
+<div>
+<input class="form-control" id="captcha-input" placeholder="Введите код или сумму" required="" type="text"/>
+<button class="btn-sm" id="verify-captcha-btn" type="button">
+         Проверить
+        </button>
+</div>
+<div class="captcha-status" id="captcha-status">
+</div>
+</div>
+<div class="form-actions">
+<button class="btn-primary" type="submit">
+        Сформировать пропуск
+       </button>
+<button class="btn-sm" type="reset">
+        Сбросить форму
+       </button>
+</div>
+</form>
+<aside class="e-pass-card">
+<div class="e-pass-banner">
+<div>
+<span class="page-kicker">
+         Электронный пропуск
+        </span>
+<h3 class="section-title" id="pass-preview-event">
+         Гран-при Катара 2026 (F1)
+        </h3>
+</div>
+<img alt="Мир автогонок" class="brand-logo-img" src="img/logo.png"/>
+</div>
+<div class="e-pass-body">
+<div class="e-pass-row">
+<span>
+         Владелец пропуска
+        </span>
+<strong id="pass-preview-owner">
+         Не указан
+        </strong>
+</div>
+<div class="e-pass-row">
+<span>
+         Категория трибуны
+        </span>
+<strong id="pass-preview-tier">
+         Общий доступ (×1.0)
+        </strong>
+</div>
+<div class="e-pass-row">
+<span>
+         Билетов в корзине
+        </span>
+<strong id="pass-preview-qty">
+         1 шт.
+        </strong>
+</div>
+<div class="e-pass-row">
+<span>
+         Дополнительные опции
+        </span>
+<strong id="pass-preview-extras">
+         Нет
+        </strong>
+</div>
+<div class="e-pass-row">
+<span>
+         Итоговая стоимость
+        </span>
+<strong id="pass-preview-total">
+         320 €
+        </strong>
+</div>
+<div class="e-pass-status" id="pass-confirm-status">
+        Ожидание заполнения формы и подтверждения проверочного кода.
+       </div>
+</div>
+</aside>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Мир автогонок</strong>
+      <p>Автоспортивный портал: дисциплины, трассы, техника, история и билеты.</p>
+    </div>
+    <ul aria-label="Страницы сайта">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="tracks.html">Трассы</a></li>
+      <li><a href="garage.html">Техника</a></li>
+      <li><a href="history.html">История</a></li>
+      <li><a href="tickets.html">Билеты</a></li>
+    </ul>
+    <div>
+      <p>Фотографии — Wikimedia Commons, авторы указаны под снимками.</p>
+      <p><a href="photo-credits.html">Источники фотографий</a></p>
+      <p><button class="toggle" id="back-to-top" type="button">Наверх</button></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

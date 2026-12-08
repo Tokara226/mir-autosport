@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Гоночная техника — Мир автогонок</title>
+<link href="img/logo.png" rel="icon" type="image/png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap&subset=cyrillic">
+<link href="css/style.css" rel="stylesheet"/>
+<link rel="stylesheet" href="css/layout.css">
+<script defer="True" src="js/common.js">
+</script>
+<script defer="True" src="js/garage.js">
+</script>
+</head>
+<body data-page="garage">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Мир автогонок</a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link" href="tracks.html">Трассы</a>
+      <a class="nav-link active" href="garage.html" aria-current="page">Техника</a>
+      <a class="nav-link" href="history.html">История</a>
+      <a class="nav-link" href="tickets.html">Билеты</a>
+    </nav>
+    <div class="header-right">
+      <button class="toggle" id="theme-toggle-btn" type="button" aria-pressed="true"><span id="theme-toggle-label">Светлая тема</span></button>
+      <button class="toggle burger-btn" id="burger-btn" type="button" aria-controls="main-nav" aria-expanded="false">Меню</button>
+    </div>
+  </div>
+</header>
+<main class="container" id="top">
+<section class="garage-intro"><div><span class="page-kicker">Инженерия / 02</span><h1>Гоночная<br/><em>техника</em></h1></div><div><p>Четыре класса. Четыре инженерных подхода. Сравните автомобили, изучите их устройство и рассмотрите детали.</p><a class="garage-jump" href="#comparison">Сравнить характеристики ↓</a></div></section>
+
+<!-- 1. ПОДРОБНЫЙ РАЗБОР ВЫБРАННОГО КЛАССА -->
+<section aria-labelledby="catalog-title" class="garage-catalog"><div class="garage-section-label"><h2 id="catalog-title">Машины в деталях</h2><span>01 — 04 / Классы автоспорта</span></div><div class="garage-catalog-grid" id="garage-catalog"></div></section><section class="section-block garage-comparison" id="comparison"><div class="section-head"><div><h2 class="section-title">Сравнение классов</h2><p class="section-sub">Ориентировочные характеристики из исходного справочника; конкретные значения зависят от регламента и года.</p></div></div><div aria-label="Таблица сравнения автомобилей" class="garage-table-wrap" tabindex="0"><table class="garage-table" id="garage-table"></table></div></section>
+<!-- 2. КАК УСТРОЕН ГОНОЧНЫЙ АВТОМОБИЛЬ ПРОСТЫМ ЯЗЫКОМ -->
+<section class="section-block">
+<div class="section-head">
+<div>
+<h2 class="section-title">
+       Как устроен современный гоночный автомобиль
+      </h2>
+<p class="section-sub">
+       Нажмите на любую карточку, чтобы раскрыть подробное объяснение без сложных формул
+      </p>
+</div>
+</div>
+<div class="systems-grid" id="systems-grid">
+<article class="system-card open">
+<button class="system-head" type="button">
+<span class="system-title">
+        1. Аэродинамика и прижимная сила
+       </span>
+<span class="system-toggle">
+        −
+       </span>
+</button>
+<p class="system-summary">
+       Антикрылья и профилированное днище работают как перевернутое крыло самолета: вместо того чтобы поднимать машину в воздух, поток прижимает ее к асфальту.
+      </p>
+<div class="system-more">
+       Чем выше прижимная сила, тем быстрее автомобиль может проезжать повороты без сноса, но тем сильнее сопротивление воздуха на прямых. Поэтому инженеры подбирают угол наклона крыльев под каждую трассу отдельно.
+      </div>
+</article>
+<article class="system-card">
+<button class="system-head" type="button">
+<span class="system-title">
+        2. Гибридные и турбированные двигатели
+       </span>
+<span class="system-toggle">
+        +
+       </span>
+</button>
+<p class="system-summary">
+       В Формуле-1 и марафонах WEC бензиновый двигатель работает в паре с электромотором, который заряжается при каждом торможении.
+      </p>
+<div class="system-more">
+       Собранная энергия хранится в компактной батарее и мгновенно выдается на колеса при разгоне из поворота или во время обгона на прямой, экономя топливо и давая взрывное ускорение.
+      </div>
+</article>
+<article class="system-card">
+<button class="system-head" type="button">
+<span class="system-title">
+        3. Гоночные шины: слики и дождевые
+       </span>
+<span class="system-toggle">
+        +
+       </span>
+</button>
+<p class="system-summary">
+       Для сухого асфальта используют абсолютно гладкие шины — слики. Они обеспечивают максимальное пятно контакта, но работают только после прогрева до ~90–100 °C.
+      </p>
+<div class="system-more">
+       Когда начинается дождь, на трассу выезжают на шинах с глубоким протектором: они способны отводить десятки литров воды в секунду, чтобы автомобиль не всплывал на лужах.
+      </div>
+</article>
+<article class="system-card">
+<button class="system-head" type="button">
+<span class="system-title">
+        4. Безопасность: карбоновый монокок и Halo
+       </span>
+<span class="system-toggle">
+        +
+       </span>
+</button>
+<p class="system-summary">
+       Пилот сидит внутри сверхпрочной капсулы из углепластика (монокока), которая окружена сминаемыми зонами, гасящими энергию удара.
+      </p>
+<div class="system-more">
+       В открытых кокпитах Формулы-1 голову пилота защищает титановая дуга Halo, способная выдержать многотонную нагрузку, а в ралли и GT эту роль выполняет стальной трубчатый каркас безопасности.
+      </div>
+</article>
+</div>
+</section>
+<!-- 3. ФОТОГАЛЕРЕЯ ТЕХНИКИ С ФИЛЬТРАЦИЕЙ И ПРОСМОТРОМ В ЛАЙТБОКСЕ -->
+<section class="section-block">
+<div class="section-head">
+<div>
+<h2 class="section-title">
+       Фотогалерея гоночной техники
+      </h2>
+<p class="section-sub">
+       Нажмите на любую фотографию, чтобы открыть ее в крупном размере
+      </p>
+</div>
+<div class="gallery-filters" id="gallery-filters">
+<button class="btn-sm active" data-cat="all" type="button">
+       Все классы
+      </button>
+<button class="btn-sm" data-cat="f1" type="button">
+       Формула-1
+      </button>
+<button class="btn-sm" data-cat="wec" type="button">
+       WEC Hypercar
+      </button>
+<button class="btn-sm" data-cat="wrc" type="button">
+       Ралли WRC
+      </button>
+<button class="btn-sm" data-cat="gt3" type="button">
+       Класс GT3
+      </button>
+</div>
+</div>
+<div class="gallery-grid" id="gallery-grid">
+</div>
+</section>
+</main>
+<!-- Лайтбокс для просмотра фото -->
+<div aria-label="Просмотр материала" aria-modal="true" class="modal-backdrop" id="lightbox-modal" role="dialog">
+<div class="lightbox-window">
+<img alt="" id="lightbox-img"/>
+<div class="lightbox-foot">
+<span id="lightbox-caption">
+</span>
+<button class="btn-sm" id="lightbox-close" type="button">
+      Закрыть ✕
+     </button>
+</div>
+</div>
+</div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Мир автогонок</strong>
+      <p>Автоспортивный портал: дисциплины, трассы, техника, история и билеты.</p>
+    </div>
+    <ul aria-label="Страницы сайта">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="tracks.html">Трассы</a></li>
+      <li><a href="garage.html">Техника</a></li>
+      <li><a href="history.html">История</a></li>
+      <li><a href="tickets.html">Билеты</a></li>
+    </ul>
+    <div>
+      <p>Фотографии — Wikimedia Commons, авторы указаны под снимками.</p>
+      <p><a href="photo-credits.html">Источники фотографий</a></p>
+      <p><button class="toggle" id="back-to-top" type="button">Наверх</button></p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

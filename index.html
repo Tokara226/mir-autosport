@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мир автогонок</title>
+<link rel="icon" href="img/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap&subset=cyrillic">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/base.css">
+<script defer src="js/common.js"></script>
+<script defer src="js/index.js"></script>
+</head>
+<body data-page="index">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Мир автогонок</a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a class="nav-link active" href="index.html" aria-current="page">Главная</a>
+      <a class="nav-link" href="tracks.html">Трассы</a>
+      <a class="nav-link" href="garage.html">Техника</a>
+      <a class="nav-link" href="history.html">История</a>
+      <a class="nav-link" href="tickets.html">Билеты</a>
+    </nav>
+    <div class="header-right">
+      <button class="toggle" id="theme-toggle-btn" type="button" aria-pressed="true"><span id="theme-toggle-label">Светлая тема</span></button>
+      <button class="toggle burger-btn" id="burger-btn" type="button" aria-controls="main-nav" aria-expanded="false">Меню</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <figure class="hero">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/2024_6_Hours_of_Spa-Francorchamps_Manthey_PureRxcing_Porsche_911_GT3_R_No.92_%28DSC05555%29.jpg" alt="Porsche 911 GT3 R №92 на 6 часах Спа-Франкоршам, 2024" fetchpriority="high">
+    <div class="hero-text">
+      <h1>Мир <span>автогонок</span></h1>
+      <p>Формула-1, гонки на выносливость, ралли и GT3: трассы, техника и история мирового автоспорта.</p>
+      <a class="btn" href="#disciplines">Дисциплины</a>
+    </div>
+    <figcaption>Porsche 911 GT3 R №92, Спа, 2024 · MarcelX42, CC BY-SA 4.0</figcaption>
+  </figure>
+
+  <section class="section" id="disciplines">
+    <div class="wrap">
+      <h2>Четыре дисциплины</h2>
+      <p class="lead">Разные машины, трассы и форматы гонки. Под каждой фотографией — основные данные.</p>
+      <div class="disc">
+        <article>
+          <figure><div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/5/55/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3912_by_Stepro.jpg" alt="Ferrari SF-24 на Гран-при Нидерландов 2024" loading="lazy"></div>
+          <figcaption>Ferrari SF-24, Зандворт, 2024 · Steffen Prößdorf, CC BY-SA 4.0</figcaption></figure>
+          <h3>Формула-1</h3>
+          <p>Кольцевые гонки на машинах с открытыми колёсами. С 2026 года действует новый регламент: болиды легче и компактнее, с подвижными аэродинамическими элементами.</p>
+          <details><summary>Характеристики</summary>
+            <dl class="specs"><dt>Мощность</dt><dd>около 1000 л.с.</dd><dt>Масса</dt><dd>от 768 кг</dd><dt>Дистанция</dt><dd>около 305 км</dd></dl>
+          </details>
+        </article>
+        <article>
+          <figure><div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/2024_24_Hours_of_Le_Mans_%2854093434907%29.jpg" alt="Ferrari 499P на 24 часах Ле-Мана 2024" loading="lazy"></div>
+          <figcaption>Ferrari 499P №50, Ле-Ман, 2024 · Mickael Le rouzic, CC BY 2.0</figcaption></figure>
+          <h3>Гонки на выносливость</h3>
+          <p>Чемпионат мира WEC: заезды на 6, 8, 10 и 24 часа. Главное событие — 24 часа Ле-Мана; в одной гонке стартуют прототипы Hypercar и гран-туристы LMGT3.</p>
+          <details><summary>Характеристики</summary>
+            <dl class="specs"><dt>Мощность</dt><dd>до 500 кВт (680 л.с.)</dd><dt>Масса</dt><dd>от 1030 кг</dd><dt>Длительность</dt><dd>6–24 часа</dd></dl>
+          </details>
+        </article>
+        <article>
+          <figure><div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/2023_Central_European_Rally_-_Ogier.jpg" alt="Toyota GR Yaris Rally1 на Центральноевропейском ралли 2023" loading="lazy"></div>
+          <figcaption>Toyota GR Yaris Rally1, Центральноевропейское ралли, 2023 · Miloslav Rejha</figcaption></figure>
+          <h3>Ралли</h3>
+          <p>Гонка на время по закрытым дорогам общего пользования: от снега Монте-Карло до финского гравия. В экипаже двое — пилот и штурман.</p>
+          <details><summary>Характеристики</summary>
+            <dl class="specs"><dt>Мощность</dt><dd>около 380 л.с.</dd><dt>Масса</dt><dd>от 1180 кг</dd><dt>Дистанция</dt><dd>16–20 спецучастков</dd></dl>
+          </details>
+        </article>
+        <article>
+          <figure><div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/2024_6_Hours_of_Spa-Francorchamps_Manthey_EMA_Porsche_911_GT3_R_No.91_%28DSC02368%29.jpg" alt="Porsche 911 GT3 R №91 на 6 часах Спа-Франкоршам, 2024" loading="lazy"></div>
+          <figcaption>Porsche 911 GT3 R №91, Спа, 2024 · MarcelX42, CC BY-SA 4.0</figcaption></figure>
+          <h3>GT3</h3>
+          <p>Гоночные версии серийных суперкаров. Различия между марками выравнивает баланс производительности (BoP), поэтому борьба на трассе плотная.</p>
+          <details><summary>Характеристики</summary>
+            <dl class="specs"><dt>Мощность</dt><dd>500–550 л.с.</dd><dt>Масса</dt><dd>от 1280 кг</dd><dt>Формат</dt><dd>спринты по часу, марафоны до 24 часов</dd></dl>
+          </details>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="calendar">
+    <div class="wrap">
+      <h2>Ближайшие гонки</h2>
+      <div class="filters" id="schedule-filters" role="group" aria-label="Фильтр по серии">
+        <button class="toggle active" type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button class="toggle" type="button" data-filter="Formula 1" aria-pressed="false">Formula 1</button>
+        <button class="toggle" type="button" data-filter="FIA WEC" aria-pressed="false">FIA WEC</button>
+        <button class="toggle" type="button" data-filter="FIA WRC" aria-pressed="false">FIA WRC</button>
+        <button class="toggle" type="button" data-filter="FIA GT" aria-pressed="false">FIA GT</button>
+      </div>
+      <ol id="schedule-list"></ol>
+    </div>
+  </section>
+
+  <section class="section" id="tracks">
+    <div class="wrap split">
+      <figure>
+        <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/Francorchamps01.jpg" alt="Эо-Руж и Раидийон, Спа-Франкоршам" loading="lazy"></div>
+        <figcaption>Эо-Руж и Раидийон, Спа-Франкоршам · Vberger, общественное достояние</figcaption>
+      </figure>
+      <div>
+        <h2>Атлас трасс</h2>
+        <p class="lead">Четыре автодрома, определившие развитие мирового автоспорта: Монца, Спа, Ле-Ман и Нюрбургринг.</p>
+        <div class="rows">
+          <a href="tracks.html"><span>Монца</span><span>Италия</span><span>5,79 км</span></a>
+          <a href="tracks.html"><span>Спа-Франкоршам</span><span>Бельгия</span><span>7,00 км</span></a>
+          <a href="tracks.html"><span>Ле-Ман</span><span>Франция</span><span>13,63 км</span></a>
+          <a href="tracks.html"><span>Нюрбургринг, Северная петля</span><span>Германия</span><span>20,83 км</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="garage">
+    <div class="wrap split">
+      <div>
+        <h2>Техника</h2>
+        <p class="lead">Каталог четырёх классов: болид Формулы-1, Hypercar, Rally1 и GT3. Характеристики, сравнительная таблица и разбор конструкции — аэродинамика, силовая установка, шины, безопасность.</p>
+        <p class="action"><a class="btn" href="garage.html">Открыть каталог</a></p>
+      </div>
+      <figure>
+        <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Ferrari_499P_at_the_Le_Mans_Museum.jpg" alt="Ferrari 499P в музее Ле-Мана" loading="lazy"></div>
+        <figcaption>Ferrari 499P, музей Ле-Мана · DgOlsen, CC BY-SA 4.0</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="history">
+    <div class="wrap split split-history">
+      <div>
+        <h2>История</h2>
+        <ol class="chrono">
+          <li><b>1923</b><p><strong>Первые 24 часа Ле-Мана</strong>Гонка на выносливость, давшая название целому направлению автоспорта.</p></li>
+          <li><b>1950</b><p><strong>Первый чемпионат мира Формулы-1</strong>Открывающий этап прошёл в Сильверстоуне.</p></li>
+          <li><b>1973</b><p><strong>Первый чемпионат мира по ралли</strong>Старт сезона — Ралли Монте-Карло.</p></li>
+        </ol>
+        <p class="action"><a class="btn" href="history.html">Весь архив</a></p>
+      </div>
+      <figure>
+        <div class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0a/1966_Ford_GT_40_Mk_II_Miles-Hulme.jpg" alt="Ford GT40 Mk II на Ле-Мане, 1966" loading="lazy"></div>
+        <figcaption>Ford GT40 Mk II №1, Ле-Ман, 1966 · Sicnag, CC BY 2.0</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="tickets">
+    <div class="wrap notice">
+      <div>
+        <h2>Билеты</h2>
+        <p class="lead">Выбор соревнования, количество билетов, корзина и оформление заказа.</p>
+      </div>
+      <a class="btn" href="tickets.html">Перейти к билетам</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Мир автогонок</strong>
+      <p>Автоспортивный портал: дисциплины, трассы, техника, история и билеты.</p>
+    </div>
+    <ul aria-label="Страницы сайта">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="tracks.html">Трассы</a></li>
+      <li><a href="garage.html">Техника</a></li>
+      <li><a href="history.html">История</a></li>
+      <li><a href="tickets.html">Билеты</a></li>
+    </ul>
+    <div>
+      <p>Фотографии — Wikimedia Commons, авторы указаны под снимками.</p>
+      <p><a href="photo-credits.html">Источники фотографий</a></p>
+      <p><button class="toggle" id="back-to-top" type="button">Наверх</button></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

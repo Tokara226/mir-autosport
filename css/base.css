@@ -1,0 +1,101 @@
+/* Главная страница: содержимое. Цвета, шапка и подвал — в layout.css. */
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1rem/1.65 var(--font-body); overflow-x: hidden; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; transition: color var(--t); }
+a:hover { color: var(--accent); }
+ul, ol { list-style: none; padding: 0; margin: 0; }
+h1, h2, h3, p, figure, dl { margin: 0; }
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.1; letter-spacing: -.01em; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 600; margin-bottom: 14px; }
+h3 { font-size: 1.75rem; font-weight: 600; margin-bottom: 10px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.section { padding: 96px 0; }
+.section-alt { background: var(--bg-alt); }
+.lead { color: var(--muted); font-size: 1.125rem; max-width: 60ch; }
+
+.btn { display: inline-block; padding: 14px 28px; background: var(--accent); color: var(--on-accent); font-weight: 600; border-radius: var(--radius); transition: filter var(--t), transform var(--t); }
+.btn:hover { color: var(--on-accent); filter: brightness(1.08); transform: translateY(-1px); }
+
+/* Первый экран */
+.hero { position: relative; min-height: min(84vh, 800px); display: flex; align-items: flex-end; color: var(--on-photo); background: #111113; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center; }
+.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(17,17,19,.9) 0%, rgba(17,17,19,.55) 42%, rgba(17,17,19,0) 72%), linear-gradient(0deg, rgba(17,17,19,.5) 0%, rgba(17,17,19,0) 35%); }
+.hero-text { position: relative; z-index: 1; width: min(1320px, 100%); margin: 0 auto; padding: 96px 24px 80px; }
+.hero h1 { font-size: clamp(3.2rem, 9.5vw, 7.5rem); font-weight: 700; font-style: italic; text-transform: uppercase; line-height: .92; letter-spacing: -.015em; }
+.hero h1 span { color: #F06B45; }
+.hero p { max-width: 44ch; margin: 28px 0 36px; font-size: 1.2rem; color: rgba(245,242,238,.88); }
+.hero figcaption { position: absolute; right: 24px; bottom: 14px; z-index: 1; margin: 0; color: var(--on-photo); font-size: .75rem; opacity: .7; }
+
+/* Фото */
+.photo { overflow: hidden; background: var(--bg-alt); border-radius: var(--radius); }
+.photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 250ms ease; }
+.photo:hover img { transform: scale(1.03); }
+.photo-missing { visibility: hidden; }
+figcaption { margin-top: 10px; color: var(--muted); font-size: .8rem; }
+
+/* Дисциплины: сетка 7/5 и 5/7 */
+.disc { display: grid; grid-template-columns: repeat(12, 1fr); gap: 64px 28px; margin-top: 48px; }
+.disc article { grid-column: span 5; }
+.disc article:nth-child(4n+1), .disc article:nth-child(4n+4) { grid-column: span 7; }
+.disc .photo { height: 380px; }
+.disc p { margin-bottom: 14px; color: var(--muted); }
+summary { cursor: pointer; color: var(--accent); font-weight: 500; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: '+'; margin-left: 8px; }
+details[open] summary::after { content: '−'; }
+.specs { display: grid; grid-template-columns: max-content 1fr; gap: 8px 28px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .95rem; }
+.specs dt { color: var(--muted); }
+.specs dd { margin: 0; }
+
+/* Календарь */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 24px; }
+.event { display: grid; grid-template-columns: 190px 1fr 110px 1fr 90px; gap: 16px; align-items: baseline; margin: 0 -12px; padding: 18px 12px; border-top: 1px solid var(--line); border-radius: var(--radius); transition: background var(--t); font-variant-numeric: tabular-nums; }
+.event:hover { background: var(--bg); }
+.event strong { font-weight: 600; }
+.event .series, .event .venue { color: var(--muted); }
+.event .buy { color: var(--accent); font-weight: 500; text-align: right; }
+.empty { padding: 24px 0; color: var(--muted); }
+
+/* Трассы и техника */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+.split .photo { height: 500px; }
+.rows { margin-top: 28px; }
+.rows a { display: grid; grid-template-columns: 1fr auto auto; gap: 24px; margin: 0 -12px; padding: 16px 12px; border-top: 1px solid var(--line); border-radius: var(--radius); transition: background var(--t); }
+.rows a:hover { background: var(--bg-alt); color: inherit; }
+.rows a:hover span:first-child { color: var(--accent); }
+.rows span:not(:first-child) { color: var(--muted); }
+.section-alt .rows a:hover { background: var(--bg); }
+.action { margin-top: 28px; }
+
+/* История */
+.split-history { grid-template-columns: 1.3fr 1fr; }
+.split-history .photo { height: 420px; }
+.chrono { margin-top: 28px; }
+.chrono li { display: grid; grid-template-columns: 130px 1fr; gap: 24px; padding: 22px 0; border-top: 1px solid var(--line); }
+.chrono li:last-child { border-bottom: 1px solid var(--line); }
+.chrono b { font: 600 2.8rem/1 var(--font-head); color: var(--accent); }
+.chrono p { color: var(--muted); }
+.chrono strong { display: block; color: var(--text); }
+
+/* Билеты */
+.notice { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; }
+
+@media (max-width: 900px) {
+    .section { padding: 64px 0; }
+    .hero::after { background: linear-gradient(0deg, rgba(17,17,19,.92) 0%, rgba(17,17,19,.4) 70%, rgba(17,17,19,.1) 100%); }
+    .hero-text { padding: 72px 24px 48px; }
+    .disc article, .disc article:nth-child(4n+1), .disc article:nth-child(4n+4) { grid-column: 1 / -1; }
+    .disc .photo { height: 240px; }
+    .split, .split-history { grid-template-columns: 1fr; gap: 32px; }
+    .split .photo, .split-history .photo { height: 280px; }
+    .event { grid-template-columns: 1fr; gap: 2px; }
+    .event .buy { text-align: left; margin-top: 6px; }
+    .chrono li { grid-template-columns: 90px 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .photo img, .btn { transition: none; }
+}

@@ -1,0 +1,128 @@
+{
+  "hero": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/2024_6_Hours_of_Spa-Francorchamps_Manthey_PureRxcing_Porsche_911_GT3_R_No.92_%28DSC05555%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/df/2024_6_Hours_of_Spa-Francorchamps_Manthey_PureRxcing_Porsche_911_GT3_R_No.92_%28DSC05555%29.jpg",
+    "local": "img/hero.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Manthey_PureRxcing_Porsche_911_GT3_R_No.92_%28DSC05555%29.jpg",
+    "author": "MarcelX42",
+    "license": "CC BY-SA 4.0",
+    "description": "Porsche 911 GT3 R №92, Спа, 2024"
+  },
+  "f1": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3912_by_Stepro.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/55/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3912_by_Stepro.jpg",
+    "local": "img/f1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3912_by_Stepro.jpg",
+    "author": "Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "description": "Ferrari SF-24, Зандворт, 2024"
+  },
+  "wec": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/2024_24_Hours_of_Le_Mans_%2854093434907%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/2024_24_Hours_of_Le_Mans_%2854093434907%29.jpg",
+    "local": "img/wec.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_24_Hours_of_Le_Mans_%2854093434907%29.jpg",
+    "author": "Mickael Le rouzic",
+    "license": "CC BY 2.0",
+    "description": "Ferrari 499P №50, Ле-Ман, 2024"
+  },
+  "wrc": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2023_Central_European_Rally_-_Ogier.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2023_Central_European_Rally_-_Ogier.jpg",
+    "local": "img/wrc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Central_European_Rally_-_Ogier.jpg",
+    "author": "Miloslav Rejha",
+    "license": "см. лицензию на странице файла",
+    "description": "Toyota GR Yaris Rally1, Центральноевропейское ралли, 2023"
+  },
+  "gt3": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2024_6_Hours_of_Spa-Francorchamps_Manthey_EMA_Porsche_911_GT3_R_No.91_%28DSC02368%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2024_6_Hours_of_Spa-Francorchamps_Manthey_EMA_Porsche_911_GT3_R_No.91_%28DSC02368%29.jpg",
+    "local": "img/gt3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_6_Hours_of_Spa-Francorchamps_Manthey_EMA_Porsche_911_GT3_R_No.91_%28DSC02368%29.jpg",
+    "author": "MarcelX42",
+    "license": "CC BY-SA 4.0",
+    "description": "Porsche 911 GT3 R №91, Спа, 2024"
+  },
+  "f1-garage": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3919_by_Stepro.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3919_by_Stepro.jpg",
+    "local": "img/f1-garage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3919_by_Stepro.jpg",
+    "author": "Steffen Prößdorf",
+    "license": "CC BY-SA 4.0",
+    "description": "Ferrari SF-24, Зандворт, 2024"
+  },
+  "wec-garage": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ferrari_499P_at_the_Le_Mans_Museum.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ferrari_499P_at_the_Le_Mans_Museum.jpg",
+    "local": "img/wec-garage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferrari_499P_at_the_Le_Mans_Museum.jpg",
+    "author": "DgOlsen",
+    "license": "CC BY-SA 4.0",
+    "description": "Ferrari 499P, музей Ле-Мана"
+  },
+  "wrc-garage": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Toyota_2023_RE.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Toyota_2023_RE.jpg",
+    "local": "img/wrc-garage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_2023_RE.jpg",
+    "author": "Kasepats",
+    "license": "CC0 1.0",
+    "description": "Toyota GR Yaris Rally1, сервисная зона Ралли Эстонии, 2023"
+  },
+  "gt3-garage": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2025_Porsche_911_GT3_R_Rennsport.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/2025_Porsche_911_GT3_R_Rennsport.jpg",
+    "local": "img/gt3-garage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Porsche_911_GT3_R_Rennsport.jpg",
+    "author": "MrWalkr",
+    "license": "CC BY-SA 4.0",
+    "description": "Porsche 911 GT3 R Rennsport, выставка, 2025"
+  },
+  "history": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/1966_Ford_GT_40_Mk_II_Miles-Hulme.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/1966_Ford_GT_40_Mk_II_Miles-Hulme.jpg",
+    "local": "img/history.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1966_Ford_GT_40_Mk_II_Miles-Hulme.jpg",
+    "author": "Sicnag",
+    "license": "CC BY 2.0",
+    "description": "Ford GT40 Mk II №1, автомобиль Ле-Мана 1966 года"
+  },
+  "monza": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Jenson_Button_%286147947061%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Jenson_Button_%286147947061%29.jpg",
+    "local": "img/monza.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Jenson_Button_%286147947061%29.jpg",
+    "author": "Nic Redhead",
+    "license": "см. лицензию на странице файла",
+    "description": "Монца: выход из Параболики, 2011"
+  },
+  "spa": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Francorchamps01.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Francorchamps01.jpg",
+    "local": "img/spa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Francorchamps01.jpg",
+    "author": "Vberger",
+    "license": "Public domain",
+    "description": "Eau Rouge и Raidillon, Спа-Франкоршам"
+  },
+  "lemans": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Night_view_of_the_pit_straight_at_the_2023_Le_Mans_%2853469109972%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Night_view_of_the_pit_straight_at_the_2023_Le_Mans_%2853469109972%29.jpg",
+    "local": "img/lemans.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Night_view_of_the_pit_straight_at_the_2023_Le_Mans_%2853469109972%29.jpg",
+    "author": "Martin Lee",
+    "license": "CC BY-SA 2.0",
+    "description": "Стартовая прямая Ле-Мана ночью, 2023"
+  },
+  "nurburgring": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Nordschleife_Br%C3%BCnnchen_201204061.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Nordschleife_Br%C3%BCnnchen_201204061.JPG",
+    "local": "img/nurburgring.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nordschleife_Br%C3%BCnnchen_201204061.JPG",
+    "author": "BedaNo1",
+    "license": "CC BY-SA 3.0",
+    "description": "Участок Brünnchen, Северная петля Нюрбургринга"
+  }
+}
